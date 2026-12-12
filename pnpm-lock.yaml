@@ -19,8 +19,8 @@ catalogs:
       specifier: ^1.20.0
       version: 1.20.0
     hono:
-      specifier: ^4.13.5
-      version: 4.13.5
+      specifier: ^5.0.1
+      version: 5.0.1
     tsx:
       specifier: ^4.23.13
       version: 4.23.13
@@ -67,10 +67,10 @@ importers:
     dependencies:
       '@hono/node-server':
         specifier: 'catalog:'
-        version: 2.1.1(hono@4.13.5)
+        version: 2.1.1(hono@5.0.1)
       '@hono/zod-openapi':
         specifier: 'catalog:'
-        version: 1.6.1(hono@4.13.5)(zod@4.5.4)
+        version: 1.6.1(hono@5.0.1)(zod@4.5.4)
       '@zodapi/client':
         specifier: workspace:*
         version: link:../../packages/client
@@ -85,7 +85,7 @@ importers:
         version: link:../../packages/hono
       hono:
         specifier: 'catalog:'
-        version: 4.13.5
+        version: 5.0.1
       zod:
         specifier: 'catalog:'
         version: 4.5.4
@@ -105,10 +105,10 @@ importers:
     devDependencies:
       '@hono/node-server':
         specifier: 'catalog:'
-        version: 2.1.1(hono@4.13.5)
+        version: 2.1.1(hono@5.0.1)
       '@hono/zod-openapi':
         specifier: 'catalog:'
-        version: 1.6.1(hono@4.13.5)(zod@4.5.4)
+        version: 1.6.1(hono@5.0.1)(zod@4.5.4)
       '@zodapi/hono':
         specifier: workspace:*
         version: link:../hono
@@ -117,7 +117,7 @@ importers:
         version: 1.20.0(debug@4.4.3)
       hono:
         specifier: 'catalog:'
-        version: 4.13.5
+        version: 5.0.1
       zod:
         specifier: 'catalog:'
         version: 4.5.4
@@ -126,7 +126,7 @@ importers:
     devDependencies:
       '@hono/zod-openapi':
         specifier: 'catalog:'
-        version: 1.6.1(hono@4.13.5)(zod@4.5.4)
+        version: 1.6.1(hono@5.0.1)(zod@4.5.4)
       '@types/node':
         specifier: 'catalog:'
         version: 26.4.1
@@ -138,7 +138,7 @@ importers:
         version: link:../hono
       hono:
         specifier: 'catalog:'
-        version: 4.13.5
+        version: 5.0.1
       tsx:
         specifier: 'catalog:'
         version: 4.23.13
@@ -160,10 +160,10 @@ importers:
     devDependencies:
       '@hono/zod-openapi':
         specifier: 'catalog:'
-        version: 1.6.1(hono@4.13.5)(zod@4.5.4)
+        version: 1.6.1(hono@5.0.1)(zod@4.5.4)
       hono:
         specifier: 'catalog:'
-        version: 4.13.5
+        version: 5.0.1
       zod:
         specifier: 'catalog:'
         version: 4.5.4
@@ -1096,9 +1096,9 @@ packages:
     resolution: {integrity: sha512-T2UbfbBEF32wiepXIsMlTW9+dDYC6wMh/t/vYA4tuOMKqWz/n3vr1NFSxQiyP+zk2mXsoMA/i/7qV6LKut1t1A==}
     engines: {node: '>= 0.4'}
 
-  hono@4.13.5:
-    resolution: {integrity: sha512-O6+/eCYRkzzzy0rPWwKLiGBR1nFuUPZynnwjxN1MBA62NNqbT0wQEzQyK2gSO5yDIDB336sXQleAhOHrzlYyKw==}
-    engines: {node: '>=16.9.0'}
+  hono@5.0.1:
+    resolution: {integrity: sha512-siurwv4W+0FS3eK2HSrvq01HB3HPC4dQCKtjiKVArZfCFgZldKjAqjrSJwjGTFY3oDjOrholT29hcV/VzMiiWw==}
+    engines: {node: '>=22.12.0'}
 
   https-proxy-agent@5.0.1:
     resolution: {integrity: sha512-dFcAjpTQFgoLMzC2VwU+C/CbS7uRL0lWmxDITmqm7C+7F0Odmj6s9l6alZc6AELXhrnggM2CeWSXHGOdX2YtwA==}
@@ -1636,21 +1636,21 @@ snapshots:
   '@esbuild/win32-x64@0.28.2':
     optional: true
 
-  '@hono/node-server@2.1.1(hono@4.13.5)':
+  '@hono/node-server@2.1.1(hono@5.0.1)':
     dependencies:
-      hono: 4.13.5
+      hono: 5.0.1
 
-  '@hono/zod-openapi@1.6.1(hono@4.13.5)(zod@4.5.4)':
+  '@hono/zod-openapi@1.6.1(hono@5.0.1)(zod@4.5.4)':
     dependencies:
       '@asteasolutions/zod-to-openapi': 9.1.0(zod@4.5.4)
-      '@hono/zod-validator': 0.9.0(hono@4.13.5)(zod@4.5.4)
-      hono: 4.13.5
+      '@hono/zod-validator': 0.9.0(hono@5.0.1)(zod@4.5.4)
+      hono: 5.0.1
       openapi3-ts: 4.6.1
       zod: 4.5.4
 
-  '@hono/zod-validator@0.9.0(hono@4.13.5)(zod@4.5.4)':
+  '@hono/zod-validator@0.9.0(hono@5.0.1)(zod@4.5.4)':
     dependencies:
-      hono: 4.13.5
+      hono: 5.0.1
       zod: 4.5.4
 
   '@jridgewell/sourcemap-codec@1.5.5': {}
@@ -2113,7 +2113,7 @@ snapshots:
     dependencies:
       function-bind: 1.1.2
 
-  hono@4.13.5: {}
+  hono@5.0.1: {}
 
   https-proxy-agent@5.0.1:
     dependencies:
